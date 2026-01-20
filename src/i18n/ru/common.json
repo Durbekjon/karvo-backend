@@ -1,0 +1,63 @@
+{
+  "HELLO": "PRIVET",
+  "deleted": "{value} успешно удален",
+  "created": "{value} успешно создан",
+  "updated": "{value} успешно обновлен",
+  "success": "Операция выполнена успешно",
+  "error": "Произошла ошибка",
+
+  "messages": {
+    "otp_sent": "Код подтверждения отправлен",
+    "register_success": "Вы успешно зарегистрированы",
+    "login_success": "Вы успешно вошли в систему",
+    "logout_success": "Вы успешно вышли из системы",
+    "password_reset": "Ссылка для сброса пароля отправлена",
+    "email_verified": "Email адрес подтвержден",
+    "profile_updated": "Профиль обновлен",
+    "cart_updated": "Корзина обновлена",
+    "order_placed": "Заказ размещен",
+    "order_confirmed": "Заказ подтвержден",
+    "order_cancelled": "Заказ отменен",
+    "payment_successful": "Платеж успешно выполнен"
+  },
+
+  "pagination": {
+    "found_items": "Найдено {count} элементов",
+    "no_items": "Элементы не найдены",
+    "page_info": "Страница {page} / {total}",
+    "showing_results": "{start}-{end} из {total} результатов"
+  },
+
+  "entities": {
+    "user": "Пользователь",
+    "product": "Товар",
+    "category": "Категория",
+    "order": "Заказ",
+    "news": "Новость",
+    "cart": "Корзина",
+    "address": "Адрес"
+  },
+
+  "status": {
+    "active": "Активный",
+    "inactive": "Неактивный",
+    "pending": "Ожидает",
+    "approved": "Одобрен",
+    "rejected": "Отклонен",
+    "completed": "Завершен",
+    "cancelled": "Отменен"
+  },
+
+  "orderStatus": {
+    "new": "Новый",
+    "pending": "Ожидает",
+    "ready_for_delivery": "Готов к доставке",
+    "delivering": "Доставляется",
+    "delivered": "Доставлен",
+    "rejected": "Отклонен",
+    "hold": "Приостановлен",
+    "archived": "Архивирован",
+    "callback": "Обратный звонок",
+    "returned": "Возвращен"
+  }
+}

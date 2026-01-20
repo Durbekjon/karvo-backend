@@ -1,0 +1,62 @@
+{
+  "deleted": "{value} successfully deleted",
+  "created": "{value} successfully created",
+  "updated": "{value} successfully updated",
+  "success": "Operation completed successfully",
+  "error": "An error occurred",
+
+  "messages": {
+    "otp_sent": "Verification code sent",
+    "register_success": "You have successfully registered",
+    "login_success": "You have successfully logged in",
+    "logout_success": "You have successfully logged out",
+    "password_reset": "Password reset link sent",
+    "email_verified": "Email address verified",
+    "profile_updated": "Profile updated",
+    "cart_updated": "Cart updated",
+    "order_placed": "Order placed",
+    "order_confirmed": "Order confirmed",
+    "order_cancelled": "Order cancelled",
+    "payment_successful": "Payment completed successfully"
+  },
+
+  "pagination": {
+    "found_items": "Found {count} items",
+    "no_items": "No items found",
+    "page_info": "Page {page} / {total}",
+    "showing_results": "{start}-{end} of {total} results"
+  },
+
+  "entities": {
+    "user": "User",
+    "product": "Product",
+    "category": "Category",
+    "order": "Order",
+    "news": "News",
+    "cart": "Cart",
+    "address": "Address"
+  },
+
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+
+  "orderStatus": {
+    "new": "New",
+    "pending": "Pending",
+    "ready_for_delivery": "Ready for delivery",
+    "delivering": "Delivering",
+    "delivered": "Delivered",
+    "rejected": "Rejected",
+    "hold": "On Hold",
+    "archived": "Archived",
+    "callback": "Callback Required",
+    "returned": "Returned"
+  }
+}

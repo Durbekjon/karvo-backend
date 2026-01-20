@@ -1,0 +1,8 @@
+{
+  "notFound": "{value} not found",
+  "productNotFound": "Product not found",
+  "empty": "{value} is empty",
+  "failed": "{value} failed",
+  "unauthorized": "Unauthorized",
+  "forbidden": "This operation is forbidden"
+}

@@ -1,0 +1,129 @@
+{
+  "phone_already_registered": "Этот номер телефона уже зарегистрирован",
+  "phone_not_found": "Номер телефона не найден",
+  "invalid_password": "Неверный пароль",
+  "user_not_found": "Пользователь не найден",
+  "access_denied": "Доступ запрещен",
+  "invalid_token": "Недействительный токен",
+  "invalid_otp": "Неверный код подтверждения",
+  "otp_expired": "Срок действия кода подтверждения истек",
+  "validation_failed": "Проверка данных не удалась",
+  "email_already_exists": "Этот email уже существует",
+  "invalid_credentials": "Неверные данные для входа",
+  "account_locked": "Аккаунт заблокирован",
+  "too_many_attempts": "Слишком много попыток. Пожалуйста, подождите немного и попробуйте снова",
+  "insufficient_permissions": "Недостаточно прав",
+  "resource_not_found": "Ресурс не найден",
+  "operation_failed": "Операция не удалась",
+  "file_upload_failed": "Загрузка файла не удалась",
+  "invalid_file_format": "Неверный формат файла",
+  "file_too_large": "Файл слишком большой",
+  "database_error": "Ошибка базы данных",
+  "network_error": "Ошибка сети",
+
+  "status": {
+    "400": "Неверный запрос",
+    "401": "Требуется авторизация",
+    "403": "Доступ запрещен",
+    "404": "Не найдено",
+    "409": "Конфликт",
+    "422": "Неверные данные",
+    "429": "Слишком много запросов",
+    "500": "Ошибка сервера",
+    "502": "Ошибка шлюза",
+    "503": "Сервис недоступен"
+  },
+
+  "validation": {
+    "required": "Это поле обязательно",
+    "email": "Неверный формат email",
+    "phone": "Неверный формат номера телефона",
+    "min_length": "Минимальная длина {min} символов",
+    "max_length": "Максимальная длина {max} символов",
+    "numeric": "Можно вводить только цифры",
+    "alpha": "Можно вводить только буквы",
+    "alphanumeric": "Можно вводить только буквы и цифры"
+  },
+
+  "order": {
+    "invalid_id_format": "Неверный формат ID заказа",
+    "not_found": "Заказ не найден",
+    "already_taken_by_operator": "Заказ уже взят оператором",
+    "operator_must_be_assigned": "Оператор должен быть назначен перед доставкой",
+    "invalid_delivery_user": "Неверный пользователь доставки",
+    "not_owner": "Вы не являетесь владельцем этого заказа",
+    "no_access": "У вас нет доступа к этому заказу",
+    "already_delivered": "Заказ уже доставлен",
+    "already_rejected": "Заказ уже отклонен",
+    "invalid_status_transition": "Неверный переход статуса оператором",
+    "not_assigned_to_delivery": "Вы не назначены на этот заказ",
+    "already_archived": "Заказ уже архивирован",
+    "already_returned": "Заказ уже возвращен",
+    "item_not_found": "Товар не найден"
+  },
+
+  "product": {
+    "not_enough_stock": "Недостаточно запасов для товара",
+    "out_of_stock": "Товар закончился",
+    "not_found_for_referral": "Товар не найден для этой реферальной ссылки"
+  },
+
+  "referral": {
+    "not_found": "Реферальная ссылка с кодом {code} не найдена"
+  },
+
+  "client": {
+    "invalid_api_key": "Неверный API ключ или клиент не найден",
+    "not_found": "Клиент не найден",
+    "already_has_address": "У клиента уже есть адрес"
+  },
+
+  "seller": {
+    "not_found": "Продавец не найден",
+    "not_authorized": "Продавец не авторизован",
+    "balance_insufficient": "Баланс продавца недостаточен",
+    "not_delivery_role": "Вы не являетесь доставщиком",
+    "not_operator_role": "Вы не являетесь оператором"
+  },
+
+  "auth": {
+    "api_key_required": "API ключ обязателен",
+    "telegram_id_required": "Telegram ID обязателен",
+    "invalid_api_key": "Неверный или истекший API ключ",
+    "api_key_not_seller": "API ключ не принадлежит продавцу",
+    "password_required": "Пароль обязателен",
+    "password_not_set": "Пароль не установлен для пользователя",
+    "phone_already_registered": "Этот номер телефона уже зарегистрирован",
+    "no_api_key_found": "API ключ не найден для этого пользователя"
+  },
+
+  "transaction": {
+    "withdraw_already_processed": "Вывод средств уже обработан",
+    "insufficient_balance": "Недостаточный баланс"
+  },
+
+  "facebook": {
+    "ad_account_not_configured": "Рекламный аккаунт Facebook не настроен для продавца",
+    "page_id_not_configured": "ID страницы Facebook не настроен",
+    "campaign_creation_failed": "Не удалось создать кампанию: {message}",
+    "campaign_update_failed": "Не удалось обновить кампанию: {message}",
+    "insights_failed": "Не удалось получить аналитику: {message}",
+    "test_webhook_failed": "Тест webhook не удался: {message}"
+  },
+
+  "file": {
+    "csv_required": "CSV файл обязателен",
+    "no_files_uploaded": "Файлы не загружены",
+    "url_required": "Параметр запроса 'url' обязателен",
+    "invalid_url_format": "Неверный формат URL в запросе 'url'",
+    "invalid_file_name": "Неверное имя файла в запросе 'url'"
+  },
+
+  "validation_errors": {
+    "invalid_date": "Неверная дата от/до",
+    "code_already_exists": "Код '{code}' уже существует. Пожалуйста, выберите другой код.",
+    "referral_not_exist": "Реферальная ссылка не существует",
+    "product_not_exist": "Товар не существует",
+    "unique_code_generation_failed": "Не удалось сгенерировать уникальный код после нескольких попыток"
+  }
+}

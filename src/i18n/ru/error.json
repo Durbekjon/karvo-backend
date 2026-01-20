@@ -1,0 +1,8 @@
+{
+  "notFound": "{value} не найден",
+  "productNotFound": "Товар не найден",
+  "empty": "{value} пуст",
+  "failed": "{value} не удалось",
+  "unauthorized": "Неавторизован",
+  "forbidden": "Эта операция запрещена"
+}

@@ -1,0 +1,9 @@
+{
+  "notFound": "{value} topilmadi",
+  "productNotFound": "Maxsulot topilmdi",
+  "empty": "{value} bo'sh",
+  "failed": "{value} bajarilmadi",
+  "unauthorized": "Ruxsat etilmagan",
+  "forbidden": "Bu operatsiyani amalga oshirish taqiqlangan",
+  "otpNotVerified": "OTP kod tasdiqlanmadi!"
+}

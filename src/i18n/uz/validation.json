@@ -1,0 +1,19 @@
+{
+  "id": "Bu maydon togri id emas",
+  "required": "Bu maydon majburiy",
+  "role": "Role shulardan biri bolishi kerak CLIENT, SELLER, OPERATOR, DELIVERY, ADMIN",
+  "isArray": "Bu maydon royxat bolishi kerak",
+  "translation-size": "Eng kami 1ta til tarjimasi qoshilishi kerak",
+  "lang": "Till keyingilardan biri bolishi kerak: uz, ru",
+  "uniquesLang": "Xar bir til bir marotaba ishlatilishi kerak",
+  "translationRequired": "Maydon tarjimasi majburiy",
+  "string": "Bu maydon matin bolishi kerak",
+  "isNumber": "Bu maydon raqam bolishi kerak",
+  "min": "Bu maydonning qiymati {value} dan kam bolmasligi kerak",
+  "max": "Bu maydonning qiymati {value} dan kop bolmasligi kerak",
+  "email": "Bu maydon email formatida bolishi kerak",
+  "invalidYouTubeUrl": "YouTube video linki noto'g'ri formatda. Masalan: https://www.youtube.com/watch?v=VIDEO_ID",
+  "phone": "Bu maydon telefon raqami formatida bolishi kerak",
+  "minLength": "Bu maydonning qiymati {value} xarflardan kam bo'lmasligi kerak",
+  "url": "Bu maydon to'g'ri URL formatida bo'lishi kerak"
+}

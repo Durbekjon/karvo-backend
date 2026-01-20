@@ -1,0 +1,21 @@
+# .dockerignore
+.git
+.gitignore
+node_modules
+dist
+coverage
+logs
+tmp
+*.log
+.env
+Dockerfile
+docker-compose.yml
+docker-compose.yaml
+uploads
+storage
+data
+.cache
+.npm
+pnpm-lock.yaml
+yarn.lock
+package-lock.json

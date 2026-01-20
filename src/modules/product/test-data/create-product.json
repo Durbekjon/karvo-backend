@@ -1,0 +1,16 @@
+{
+  "subcategory": {
+    "id": "550e8400-e29b-41d4-a716-446655440000"
+  },
+  "price": 99.99,
+  "quantity": 50,
+  "commissionAmount": 5.0,
+  "maxDiscountFromCommission": 2.0,
+  "translations": [
+    {
+      "lang": "uz",
+      "title": "Test Product",
+      "description": "Test product description"
+    }
+  ]
+}

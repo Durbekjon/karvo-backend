@@ -1,0 +1,63 @@
+{
+  "HELLO": "SALOM",
+  "deleted": "{value} muvaffaqiyatli o'chirildi",
+  "created": "{value} muvaffaqiyatli yaratildi",
+  "updated": "{value} muvaffaqiyatli yangilandi",
+  "success": "Operatsiya muvaffaqiyatli bajarildi",
+  "error": "Xatolik yuz berdi",
+
+  "messages": {
+    "otp_sent": "Tasdiqlash kodi yuborildi",
+    "register_success": "Muvaffaqiyatli ro'yxatdan o'tdingiz",
+    "login_success": "Tizimga muvaffaqiyatli kirdingiz",
+    "logout_success": "Tizimdan muvaffaqiyatli chiqdingiz",
+    "password_reset": "Parol tiklash havolasi yuborildi",
+    "email_verified": "Email manzil tasdiqlandi",
+    "profile_updated": "Profil yangilandi",
+    "cart_updated": "Savatcha yangilandi",
+    "order_placed": "Buyurtma berildi",
+    "order_confirmed": "Buyurtma tasdiqlandi",
+    "order_cancelled": "Buyurtma bekor qilindi",
+    "payment_successful": "To'lov muvaffaqiyatli amalga oshirildi"
+  },
+
+  "pagination": {
+    "found_items": "Jami {count} ta element topildi",
+    "no_items": "Hech qanday element topilmadi",
+    "page_info": "Sahifa {page} / {total}",
+    "showing_results": "{start}-{end} dan {total} ta natija"
+  },
+
+  "entities": {
+    "user": "Foydalanuvchi",
+    "product": "Mahsulot",
+    "category": "Kategoriya",
+    "order": "Buyurtma",
+    "news": "Yangilik",
+    "cart": "Savatcha",
+    "address": "Manzil"
+  },
+
+  "status": {
+    "active": "Faol",
+    "inactive": "Faol emas",
+    "pending": "Kutilmoqda",
+    "approved": "Tasdiqlangan",
+    "rejected": "Rad etilgan",
+    "completed": "Yakunlangan",
+    "cancelled": "Bekor qilingan"
+  },
+
+  "orderStatus": {
+    "new": "Yangi",
+    "pending": "Kutilmoqda",
+    "ready_for_delivery": "Yetkazishga tayyor",
+    "delivering": "Yetkazilmoqda",
+    "delivered": "Yetkazildi",
+    "rejected": "Rad etildi",
+    "hold": "To'xtatilgan",
+    "archived": "Arxivlangan",
+    "callback": "Qayta qo'ng'iroq",
+    "returned": "Qaytarildi"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "This field must be a valid ID",
+  "required": "This field is required",
+  "role": "Role must be one of: CLIENT, SELLER, OPERATOR, DELIVERY, ADMIN",
+  "isArray": "This field must be an array",
+  "translation-size": "At least 1 language translation must be added",
+  "lang": "Language must be one of: uz, ru, en",
+  "uniquesLang": "Each language must be used only once",
+  "translationRequired": "Translation field is required",
+  "string": "This field must be a string",
+  "isNumber": "This field must be a number",
+  "min": "This field value must not be less than {value}",
+  "max": "This field value must not be greater than {value}",
+  "email": "This field must be in email format",
+  "phone": "This field must be in phone number format",
+  "invalidYouTubeUrl": "YouTube video URL has invalid format. Example: https://www.youtube.com/watch?v=VIDEO_ID",
+  "minLength": "This field value must not be shorter than {value} characters",
+  "url": "This field must be in valid URL format",
+  "otp": "Otp has expired and incorrect"
+}

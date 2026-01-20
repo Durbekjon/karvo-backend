@@ -1,0 +1,129 @@
+{
+  "phone_already_registered": "Bu telefon raqam allaqachon ro'yxatdan o'tgan",
+  "phone_not_found": "Telefon raqam topilmadi",
+  "invalid_password": "Noto'g'ri parol",
+  "user_not_found": "Foydalanuvchi topilmadi",
+  "access_denied": "Ruxsat berilmagan",
+  "invalid_token": "Token yaroqsiz",
+  "invalid_otp": "Tasdiqlash kodi noto'g'ri",
+  "otp_expired": "Tasdiqlash kodi muddati tugagan",
+  "validation_failed": "Ma'lumotlar tekshiruvi muvaffaqiyatsiz",
+  "email_already_exists": "Bu email allaqachon mavjud",
+  "invalid_credentials": "Login ma'lumotlari noto'g'ri",
+  "account_locked": "Hisob bloklangan",
+  "too_many_attempts": "Juda ko'p urinishlar. Iltimos, biroz kuting va qayta urinib ko'ring",
+  "insufficient_permissions": "Yetarli ruxsat yo'q",
+  "resource_not_found": "Resurs topilmadi",
+  "operation_failed": "Operatsiya muvaffaqiyatsiz",
+  "file_upload_failed": "Fayl yuklash muvaffaqiyatsiz",
+  "invalid_file_format": "Fayl formati noto'g'ri",
+  "file_too_large": "Fayl hajmi juda katta",
+  "database_error": "Ma'lumotlar bazasi xatosi",
+  "network_error": "Tarmoq xatosi",
+
+  "status": {
+    "400": "Noto'g'ri so'rov",
+    "401": "Avtorizatsiya talab qilinadi",
+    "403": "Ruxsat berilmagan",
+    "404": "Topilmadi",
+    "409": "Konflikt",
+    "422": "Ma'lumotlar noto'g'ri",
+    "429": "Juda ko'p so'rovlar",
+    "500": "Server xatosi",
+    "502": "Gateway xatosi",
+    "503": "Xizmat mavjud emas"
+  },
+
+  "validation": {
+    "required": "Bu maydon majburiy",
+    "email": "Email formati noto'g'ri",
+    "phone": "Telefon raqam formati noto'g'ri",
+    "min_length": "Minimal uzunlik {min} ta belgi",
+    "max_length": "Maksimal uzunlik {max} ta belgi",
+    "numeric": "Faqat raqamlar kiritilishi mumkin",
+    "alpha": "Faqat harflar kiritilishi mumkin",
+    "alphanumeric": "Faqat harflar va raqamlar kiritilishi mumkin"
+  },
+
+  "order": {
+    "invalid_id_format": "Buyurtma ID formati noto'g'ri",
+    "not_found": "Buyurtma topilmadi",
+    "already_taken_by_operator": "Buyurtma allaqachon operator tomonidan olingan",
+    "operator_must_be_assigned": "Yetkazib berish oldidan operator tayinlanishi kerak",
+    "invalid_delivery_user": "Noto'g'ri yetkazib beruvchi foydalanuvchi",
+    "not_owner": "Siz bu buyurtmaning egasi emassiz",
+    "no_access": "Sizda bu buyurtmaga kirish huquqi yo'q",
+    "already_delivered": "Buyurtma allaqachon yetkazib berilgan",
+    "already_rejected": "Buyurtma allaqachon rad etilgan",
+    "invalid_status_transition": "Operator tomonidan noto'g'ri holat o'zgarishi",
+    "not_assigned_to_delivery": "Siz bu buyurtmaga tayinlanmagansiz",
+    "already_archived": "Buyurtma allaqachon arxivlangan",
+    "already_returned": "Buyurtma allaqachon qaytarilgan",
+    "item_not_found": "Mahsulot topilmadi"
+  },
+
+  "product": {
+    "not_enough_stock": "Mahsulot uchun yetarli zaxira yo'q",
+    "out_of_stock": "Mahsulot tugab qolgan",
+    "not_found_for_referral": "Bu referral havola uchun mahsulot topilmadi"
+  },
+
+  "referral": {
+    "not_found": "{code} kodli referral havola topilmadi"
+  },
+
+  "client": {
+    "invalid_api_key": "Noto'g'ri API kaliti yoki mijoz topilmadi",
+    "not_found": "Mijoz topilmadi",
+    "already_has_address": "Mijozda allaqachon manzil mavjud"
+  },
+
+  "seller": {
+    "not_found": "Sotuvchi topilmadi",
+    "not_authorized": "Sotuvchi ruxsat etilmagan",
+    "balance_insufficient": "Sotuvchi balansi yetarli emas",
+    "not_delivery_role": "Siz yetkazib beruvchi emassiz",
+    "not_operator_role": "Siz operator emassiz"
+  },
+
+  "auth": {
+    "api_key_required": "API kaliti majburiy",
+    "telegram_id_required": "Telegram ID majburiy",
+    "invalid_api_key": "Noto'g'ri yoki muddati tugagan API kaliti",
+    "api_key_not_seller": "API kaliti sotuvchiga tegishli emas",
+    "password_required": "Parol majburiy",
+    "password_not_set": "Foydalanuvchi uchun parol o'rnatilmagan",
+    "phone_already_registered": "Bu telefon raqam allaqachon ro'yxatdan o'tgan",
+    "no_api_key_found": "Bu foydalanuvchi uchun API kaliti topilmadi"
+  },
+
+  "transaction": {
+    "withdraw_already_processed": "Pul yechish allaqachon qayta ishlangan",
+    "insufficient_balance": "Yetarli balans yo'q"
+  },
+
+  "facebook": {
+    "ad_account_not_configured": "Sotuvchi uchun Facebook reklama hisobi sozlanmagan",
+    "page_id_not_configured": "Facebook sahifa ID si sozlanmagan",
+    "campaign_creation_failed": "Kampaniya yaratish muvaffaqiyatsiz: {message}",
+    "campaign_update_failed": "Kampaniya yangilash muvaffaqiyatsiz: {message}",
+    "insights_failed": "Ma'lumotlarni olish muvaffaqiyatsiz: {message}",
+    "test_webhook_failed": "Test webhook muvaffaqiyatsiz: {message}"
+  },
+
+  "file": {
+    "csv_required": "CSV fayl majburiy",
+    "no_files_uploaded": "Hech qanday fayl yuklanmagan",
+    "url_required": "'url' so'rov parametri majburiy",
+    "invalid_url_format": "'url' so'rovida noto'g'ri URL formati",
+    "invalid_file_name": "'url' so'rovida noto'g'ri fayl nomi"
+  },
+
+  "validation_errors": {
+    "invalid_date": "Noto'g'ri dan/gacha sana",
+    "code_already_exists": "'{code}' kodi allaqachon mavjud. Iltimos, boshqa kod tanlang.",
+    "referral_not_exist": "Referral havola mavjud emas",
+    "product_not_exist": "Mahsulot mavjud emas",
+    "unique_code_generation_failed": "Ko'p urinishlardan keyin noyob kod yaratib bo'lmadi"
+  }
+}

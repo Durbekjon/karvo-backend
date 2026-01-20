@@ -1,0 +1,129 @@
+{
+  "phone_already_registered": "This phone number is already registered",
+  "phone_not_found": "Phone number not found",
+  "invalid_password": "Invalid password",
+  "user_not_found": "User not found",
+  "access_denied": "Access denied",
+  "invalid_token": "Invalid token",
+  "invalid_otp": "Invalid verification code",
+  "otp_expired": "Verification code has expired",
+  "validation_failed": "Validation failed",
+  "email_already_exists": "This email already exists",
+  "invalid_credentials": "Invalid login credentials",
+  "account_locked": "Account is locked",
+  "too_many_attempts": "Too many attempts. Please wait a moment and try again",
+  "insufficient_permissions": "Insufficient permissions",
+  "resource_not_found": "Resource not found",
+  "operation_failed": "Operation failed",
+  "file_upload_failed": "File upload failed",
+  "invalid_file_format": "Invalid file format",
+  "file_too_large": "File is too large",
+  "database_error": "Database error",
+  "network_error": "Network error",
+
+  "status": {
+    "400": "Bad Request",
+    "401": "Unauthorized",
+    "403": "Forbidden",
+    "404": "Not Found",
+    "409": "Conflict",
+    "422": "Unprocessable Entity",
+    "429": "Too Many Requests",
+    "500": "Internal Server Error",
+    "502": "Bad Gateway",
+    "503": "Service Unavailable"
+  },
+
+  "validation": {
+    "required": "This field is required",
+    "email": "Invalid email format",
+    "phone": "Invalid phone number format",
+    "min_length": "Minimum length is {min} characters",
+    "max_length": "Maximum length is {max} characters",
+    "numeric": "Only numbers are allowed",
+    "alpha": "Only letters are allowed",
+    "alphanumeric": "Only letters and numbers are allowed"
+  },
+
+  "order": {
+    "invalid_id_format": "Invalid order ID format",
+    "not_found": "Order not found",
+    "already_taken_by_operator": "Order already taken by an operator",
+    "operator_must_be_assigned": "Operator must be assigned before delivery",
+    "invalid_delivery_user": "Invalid delivery user",
+    "not_owner": "You are not the owner of this order",
+    "no_access": "You do not have access to this order",
+    "already_delivered": "Order already delivered",
+    "already_rejected": "Order already rejected",
+    "invalid_status_transition": "Invalid status transition by operator",
+    "not_assigned_to_delivery": "You are not assigned to this order",
+    "already_archived": "Order already archived",
+    "already_returned": "Order already returned",
+    "item_not_found": "Item not found"
+  },
+
+  "product": {
+    "not_enough_stock": "Not enough stock for product",
+    "out_of_stock": "Product is out of stock",
+    "not_found_for_referral": "Product not found for this referral link"
+  },
+
+  "referral": {
+    "not_found": "Referral link with code {code} not found"
+  },
+
+  "client": {
+    "invalid_api_key": "Invalid API key or client not found",
+    "not_found": "Client not found",
+    "already_has_address": "Client already has an address"
+  },
+
+  "seller": {
+    "not_found": "Seller not found",
+    "not_authorized": "Seller not authorized",
+    "balance_insufficient": "Seller balance is not enough",
+    "not_delivery_role": "You are not a delivery",
+    "not_operator_role": "You are not an operator"
+  },
+
+  "auth": {
+    "api_key_required": "API key is required",
+    "telegram_id_required": "Telegram ID is required",
+    "invalid_api_key": "Invalid or expired API key",
+    "api_key_not_seller": "API key does not belong to seller",
+    "password_required": "Password is required",
+    "password_not_set": "Password not set for user",
+    "phone_already_registered": "This phone number is already registered",
+    "no_api_key_found": "No API key found for this user"
+  },
+
+  "transaction": {
+    "withdraw_already_processed": "Withdraw already processed",
+    "insufficient_balance": "Insufficient balance"
+  },
+
+  "facebook": {
+    "ad_account_not_configured": "Facebook Ad Account not configured for seller",
+    "page_id_not_configured": "Facebook Page ID not configured",
+    "campaign_creation_failed": "Failed to create campaign: {message}",
+    "campaign_update_failed": "Failed to update campaign: {message}",
+    "insights_failed": "Failed to get insights: {message}",
+    "test_webhook_failed": "Test webhook failed: {message}"
+  },
+
+  "file": {
+    "csv_required": "CSV file is required",
+    "no_files_uploaded": "No files uploaded",
+    "url_required": "Query parameter 'url' is required",
+    "invalid_url_format": "Invalid URL format in 'url' query",
+    "invalid_file_name": "Invalid file name in 'url' query"
+  },
+
+  "validation_errors": {
+    "invalid_date": "Invalid from/to date",
+    "code_already_exists": "Code '{code}' already exists. Please choose a different code.",
+    "referral_not_exist": "Referral link does not exist",
+    "product_not_exist": "Product does not exist",
+    "unique_code_generation_failed": "Unable to generate unique code after multiple attempts"
+  }
+}

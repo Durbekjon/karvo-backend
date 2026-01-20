@@ -1,0 +1,9 @@
+{
+  "iconUrl": "https://example.com/icon.png",
+  "translations": [
+    {
+      "lang": "uz",
+      "name": "Test Category"
+    }
+  ]
+}
